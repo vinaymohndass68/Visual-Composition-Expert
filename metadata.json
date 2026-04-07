@@ -1,0 +1,5 @@
+{
+  "name": "Visual Composition Expert",
+  "description": "An AI-powered tool that seamlessly integrates a product image into a scene image based on a descriptive text prompt. It adjusts for perspective, lighting, and scale to create a realistic composition.",
+  "requestFramePermissions": []
+}
